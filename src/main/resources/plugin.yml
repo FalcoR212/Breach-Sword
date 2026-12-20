@@ -1,0 +1,15 @@
+name: WardenBlade
+version: '${project.version}'
+main: it.warblade.WardenBladePlugin
+api-version: '1.21.11'
+description: Spada custom con combo da 5 e shockwave del Warden
+commands:
+  wardenblade:
+    description: Ti da la Spada del Warden
+    usage: /wardenblade [giocatore]
+    aliases: [wblade]
+    permission: wardenblade.give
+permissions:
+  wardenblade.give:
+    description: Permette di ottenere la spada
+    default: op

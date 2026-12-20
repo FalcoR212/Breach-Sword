@@ -1,0 +1,12 @@
+# Colpi consecutivi necessari per l'attacco speciale
+combo-hits: 5
+# Tempo massimo (in secondi) tra un colpo e l'altro prima che la combo si resetti
+combo-timeout-seconds: 3.0
+# Danno critico "true" (ignora l'armatura). 8.0 = 4 cuori
+critical-damage: 8.0
+# Raggio dello shockwave (blocchi)
+shockwave-radius: 7.0
+# Potenza del knockback orizzontale dello shockwave
+shockwave-strength: 1.8
+# Spinta verso l'alto
+shockwave-lift: 0.6
